@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { ArrowDown, ArrowUpRight, X } from 'lucide-react'
 import { EsArGeeMark } from '@/components/brand'
-import { imagePath } from '@/content'
+import { imagePath, SITE_INTRO } from '@/content'
 import { cn } from '@/lib/utils'
 
 interface ShowcaseSection {
@@ -50,12 +50,12 @@ export function EditorialColumnShowcase(props: EditorialColumnShowcaseProps) {
     }}>
       <div className={cn('showcase-stage', isExpanded && 'is-expanded')}>
         <div className="showcase-copy">
-          <div className="hero-kicker"><EsArGeeMark inverse={isExpanded} /><span>{props.taglineTop} {props.taglineBottom}</span></div>
+          <div className="hero-kicker"><EsArGeeMark /><span>{props.taglineTop} {props.taglineBottom}</span></div>
           <h1 aria-label={`${props.brandName} — ${props.headlineTop} ${props.headlineBottom}`}>
             <span>{props.headlineTop}</span>
             <span>{props.headlineBottom}</span>
           </h1>
-          <p>Research at the intersection of artificial intelligence, food, nutrition and health.</p>
+          <p>{SITE_INTRO}</p>
           <div className="hero-actions">
             {props.onCtaClick
               ? <a className="hero-cta" href="#contact" onClick={props.onCtaClick}>{props.ctaLabel}<ArrowUpRight aria-hidden="true" /></a>

@@ -1,5 +1,7 @@
 import { VISION } from '@/config'
 
+export const SITE_INTRO = 'Research guidance for students and early-career researchers, with diet counselling and wellbeing support planned as our next step.'
+
 export const navigation = [
   { id: 'vision', label: 'Vision' },
   { id: 'about', label: 'About' },
@@ -11,19 +13,19 @@ export const navigation = [
 export const showcase = [
   { id: 'vision', title: 'Vision', image: 'research.jpg', description: VISION.opening + VISION.emphasis + VISION.closing },
   { id: 'about', title: 'Story', image: 'food.jpg', description: 'EsArGee was founded by two researchers from different disciplines who share one standard: work that is evidence-based, transparent and built to last.' },
-  { id: 'founders', title: 'Founders', image: 'work.jpg', description: 'An AI researcher at IIT Hyderabad and a food and nutrition scientist with over a decade in teaching, research and industry consulting.' },
-  { id: 'services', title: 'Services', image: 'services.jpg', description: 'We are preparing our first offerings. They will be announced here in the coming months.' },
+  { id: 'founders', title: 'Founders', image: 'work.jpg', description: 'An independent AI researcher and a food and nutrition researcher with experience in teaching and entrepreneurship.' },
+  { id: 'services', title: 'Services', image: 'services.jpg', description: 'Our first priority is guidance on choosing research problems, developing a thesis and preparing work for journal publication. Diet counselling and wellbeing guidance are planned for a later phase.' },
 ]
 
 export const founders = [
   {
     id: 'sai', name: 'Sai Mathura Krishnan K', role: 'Co-founder', image: 'sai-mathura.jpg',
-    affiliation: 'Research Assistant, IIT Hyderabad',
+    affiliation: 'Independent researcher',
     bio: [
-      'Sai Mathura Krishnan K is a Research Assistant in the Department of Artificial Intelligence at IIT Hyderabad, working in the Machine Learning and Vision group under Dr. Vineeth N Balasubramanian. Sai Mathura Krishnan K earned an M.Sc. in Data Science and Computing from Sri Sathya Sai Institute of Higher Learning in 2024.',
-      'Sai Mathura Krishnan K develops conformal prediction methods for concept bottleneck models to make AI more reliable and interpretable. In 2024, Sai Mathura Krishnan K delivered an in-depth session on Transformers to DRDO scientists.',
+      'Sai Mathura Krishnan K is an independent researcher focused on generative learning, particularly diffusion models, score-based methods and flow matching. Sai Mathura Krishnan K earned an M.Sc. in Data Science and Computing from Sri Sathya Sai Institute of Higher Learning and previously investigated conformal prediction and interpretable AI as a research assistant at IIT Hyderabad.',
+      'Sai Mathura Krishnan K is interested in guiding students who want to explore generative modelling, its connections with reinforcement learning, or uncertainty quantification through conformal prediction. Other areas of interest include representation learning, parameter-efficient adaptation and multitask learning.',
     ],
-    badges: ['Uncertainty Estimation', 'Interpretable AI', 'Computer Vision', 'Object Detection', 'Reinforcement Learning'],
+    badges: ['Generative Learning', 'Diffusion Models', 'Flow Matching', 'Reinforcement Learning', 'Conformal Prediction'],
     links: [
       { label: 'Website', href: 'https://saimathura.github.io/' },
       { label: 'GitHub', href: 'https://github.com/saimathura' },
@@ -32,10 +34,11 @@ export const founders = [
   },
   {
     id: 'lalitha', name: 'Dr. Lalitha A', role: 'Co-founder', image: 'lalitha.jpg',
-    affiliation: 'Assistant Professor, SDNB Vaishnav College for Women',
+    affiliation: 'Food and nutrition researcher',
     bio: [
-      'Dr. Lalitha A is an Assistant Professor at SDNB Vaishnav College for Women, Chennai. Dr. Lalitha A earned a Ph.D. in Foods and Nutrition from Bharathiar University, comparing food folate in South and North Indian diets. Dr. Lalitha A has over 10 years of undergraduate and postgraduate teaching experience and has supervised 13 master’s dissertations.',
-      'Dr. Lalitha A has consulted on total folate measurement using HPLC, collaborated with industry on AI for meat quality assessment and previously ran a cold-pressed oils venture. Dr. Lalitha A serves on the advisory editorial board of the IP Journal of Nutrition, Metabolism and Health Science, reviews for MDPI Sustainability, contributed to a Springer Nature book in 2026 and has collaborated with UNSW Australia and the University of Munich.',
+      'Dr. Lalitha A has worked as an assistant professor at several colleges and has 10 years of research experience, 8 years of teaching experience and 2 years of experience as an entrepreneur. Dr. Lalitha A earned a Ph.D. in Foods and Nutrition from Bharathiar University and has supervised 13 master’s dissertations.',
+      'At EsArGee, Dr. Lalitha A aims to guide early-career researchers in choosing research problems, developing a thesis and preparing manuscripts for journal publication. Dr. Lalitha A also plans to offer diet counselling focused on obesity and PCOS/PCOD, along with practical guidance on mind management and habits for a calmer daily life.',
+      'Dr. Lalitha A has consulted on folate measurement using HPLC, collaborated with industry on AI for meat quality assessment and run a cold-pressed oils venture. Dr. Lalitha A has also contributed to a Springer Nature book and collaborated with UNSW Australia and the University of Munich.',
     ],
     badges: ['Food Composition', 'Clinical Nutrition', 'Food Product Development', 'Food Analysis (HPLC)', 'Research Methods'],
     links: [],

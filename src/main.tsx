@@ -11,7 +11,7 @@ import { Label } from '@/components/ui/label'
 import { Sheet, SheetClose, SheetContent, SheetDescription, SheetHeader, SheetTitle, SheetTrigger } from '@/components/ui/sheet'
 import { Textarea } from '@/components/ui/textarea'
 import { CONTACT_EMAIL, VISION } from '@/config'
-import { founders, imagePath, navigation, showcase } from '@/content'
+import { founders, imagePath, navigation, showcase, SITE_INTRO } from '@/content'
 import { services } from '@/services'
 import './index.css'
 
@@ -72,7 +72,7 @@ function Hero() {
         <div className="mobile-hero-intro">
           <p className="hero-kicker">Research-led. Built on trust.</p>
           <h1><span>RIGOROUS SCIENCE,</span><span>TRUSTED OUTCOMES</span></h1>
-          <p>Research at the intersection of artificial intelligence, food, nutrition and health.</p>
+          <p>{SITE_INTRO}</p>
           <div className="hero-actions">
             <Button asChild className="book-button"><a href="#contact">Book a call <ArrowUpRight aria-hidden="true" /></a></Button>
             <a className="next-link" href="#vision" aria-label="Next section: Vision"><ArrowDown aria-hidden="true" />Next</a>
@@ -167,7 +167,7 @@ function App() {
             </div>
             <div className="about-copy">
               <p>EsArGee was founded by two researchers from different disciplines who share one standard: work that is evidence-based, transparent and built to last.</p>
-              <p>We bring food and nutrition science together with AI research to ask better questions and develop methods that make the answers useful in practice.</p>
+              <p>EsArGee was created to help students and early-career researchers choose a research problem, develop a thesis and prepare their work for journal publication. Our next phase will focus on diet counselling and wellbeing.</p>
               <h3>How we work</h3>
               <ol className="process">
                 {process.map(({ title, description }, index) => (
@@ -204,7 +204,7 @@ function App() {
           <Reveal className="frame">
             <p className="section-label">Our services</p>
             <h2 id="services-title">Coming soon</h2>
-            <p className="lede">We’re preparing our first offerings and will announce them here.</p>
+            <p className="lede">We’re starting with research guidance. Diet counselling and wellbeing support will follow.</p>
             <div className="service-grid">
               {services.map(({ title, description }) => (
                 <Card key={title} className="service-card">
@@ -221,7 +221,7 @@ function App() {
       <footer className="site-footer">
         <div className="frame">
           <div className="footer-main">
-            <Wordmark inverse />
+            <Wordmark />
             <nav aria-label="Footer navigation">{navigation.map(({ id, label }) => <a key={id} href={`#${id}`}>{label}</a>)}</nav>
           </div>
           <div className="footer-bottom"><small>© 2026 EsArGee</small><a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></div>

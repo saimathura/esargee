@@ -97,7 +97,7 @@ section > .frame > h2:not(.section-label), .about h2, .contact h2 { font-size: c
 .site-header { position: sticky; top: 0; z-index: 30; background: white; border-bottom: 1px solid var(--border); }
 .header-inner { min-height: 4.55rem; display: flex; gap: 1rem; align-items: center; justify-content: space-between; }
 .wordmark { display: inline-flex; align-items: center; gap: .55rem; min-height: 44px; white-space: nowrap; font: 700 1.65rem/1 var(--font-display); color: var(--foreground); letter-spacing: -.045em; }
-.brand-mark { width: 2rem; height: 2rem; flex: none; }
+.brand-mark { width: 2.3rem; height: 3.05rem; flex: none; object-fit: contain; background: white; border-radius: .2rem; }
 .desktop-nav { display: none; gap: clamp(.95rem, 3vw, 2.45rem); }
 .desktop-nav a, .site-footer nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: .875rem; font-weight: 600; }
 .desktop-nav a:hover { color: var(--accent); }
@@ -113,7 +113,7 @@ section > .frame > h2:not(.section-label), .about h2, .contact h2 { font-size: c
 .hero { padding-block: clamp(1.25rem, 3.2vw, 2.8rem) clamp(3.25rem, 7vw, 6rem); }
 .mobile-hero-intro { padding: 1.6rem 0 1.9rem; }
 .hero-kicker { display: flex; align-items: center; gap: .7rem; color: var(--primary); font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
-.hero-kicker .brand-mark { width: 1.45rem; height: 1.45rem; }
+.hero-kicker .brand-mark { width: 1.55rem; height: 2.15rem; }
 .hero h1 { margin-block: 1.15rem; font-size: clamp(2.15rem, 8.05vw, 4.45rem); line-height: .99; letter-spacing: -.04em; }
 .hero h1 span { display: block; }
 .hero h1 span + span { color: var(--accent); }
