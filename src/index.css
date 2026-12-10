@@ -84,7 +84,7 @@ body { margin: 0; color: var(--foreground); background: var(--background); font:
 a, button { -webkit-tap-highlight-color: transparent; }
 button { cursor: pointer; }
 :where(a, button, input, textarea):focus-visible { outline: 2px solid var(--ring); outline-offset: 4px; }
-section[id], #main-content { scroll-margin-top: 5.7rem; }
+section[id], #main-content { scroll-margin-top: 7.5rem; }
 h1, h2, h3, h4 { font-family: var(--font-display); color: var(--primary); font-weight: 600; }
 section > .frame > h2:not(.section-label), .about h2, .contact h2 { font-size: clamp(2.5rem, 7vw, 4.7rem); line-height: .99; letter-spacing: -.037em; text-transform: uppercase; }
 .frame { width: min(calc(100% - 2.5rem), 1330px); margin-inline: auto; }
@@ -95,9 +95,10 @@ section > .frame > h2:not(.section-label), .about h2, .contact h2 { font-size: c
 .skip-link:focus { transform: none; }
 
 .site-header { position: sticky; top: 0; z-index: 30; background: white; border-bottom: 1px solid var(--border); }
-.header-inner { min-height: 4.55rem; display: flex; gap: 1rem; align-items: center; justify-content: space-between; }
+.header-inner { min-height: 6.75rem; display: flex; gap: 1rem; align-items: center; justify-content: space-between; }
 .wordmark { display: inline-flex; align-items: center; gap: .55rem; min-height: 44px; white-space: nowrap; font: 700 1.65rem/1 var(--font-display); color: var(--foreground); letter-spacing: -.045em; }
 .brand-mark { width: 2.3rem; height: 3.05rem; flex: none; object-fit: contain; background: white; border-radius: .2rem; }
+.site-header .brand-mark { width: 4.6rem; height: 6.1rem; }
 .desktop-nav { display: none; gap: clamp(.95rem, 3vw, 2.45rem); }
 .desktop-nav a, .site-footer nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: .875rem; font-weight: 600; }
 .desktop-nav a:hover { color: var(--accent); }
